@@ -1,0 +1,1080 @@
+{\rtf1\ansi\ansicpg950\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red22\green79\blue199;\red255\green255\blue255;\red46\green49\blue51;
+\red77\green80\blue85;\red133\green85\blue4;\red17\green93\blue62;\red136\green143\blue149;\red102\green36\blue165;
+}
+{\*\expandedcolortbl;;\cssrgb\c9804\c40392\c82353;\cssrgb\c100000\c100000\c100000;\cssrgb\c23529\c25098\c26275;
+\cssrgb\c37255\c38824\c40784;\cssrgb\c59608\c40784\c392;\cssrgb\c4314\c43137\c30980;\cssrgb\c60392\c62745\c65098;\cssrgb\c48235\c23922\c70588;
+}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3 \strokec5 <\cf2 \strokec2 html\cf4 \strokec4  \cf6 \strokec6 lang\cf5 \strokec5 =\cf7 \strokec7 "zh-TW"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cf5 \cb3 \strokec5 <\cf2 \strokec2 head\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3     \cf5 \strokec5 <\cf2 \strokec2 meta\cf4 \strokec4  \cf6 \strokec6 charset\cf5 \strokec5 =\cf7 \strokec7 "UTF-8"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 meta\cf4 \strokec4  \cf6 \strokec6 name\cf5 \strokec5 =\cf7 \strokec7 "viewport"\cf4 \strokec4  \cf6 \strokec6 content\cf5 \strokec5 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 title\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26149 \u26262 \u33457 \u38283 \u65306 AI \u26371 \u21729 \u22238 \u36092 \u38928 \u28204 \u33287 \u31934 \u28310 \u34892 \u37559 \u20114 \u21205 \u27801 \u30418 \cf5 \strokec5 </\cf2 \strokec2 title\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf8 \strokec8 <!-- Tailwind CSS -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 script\cf4 \strokec4  \cf6 \strokec6 src\cf5 \strokec5 =\cf7 \strokec7 "https://cdn.tailwindcss.com"\cf5 \strokec5 ></\cf2 \strokec2 script\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf8 \strokec8 <!-- FontAwesome for beautiful icons -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 link\cf4 \strokec4  \cf6 \strokec6 rel\cf5 \strokec5 =\cf7 \strokec7 "stylesheet"\cf4 \strokec4  \cf6 \strokec6 href\cf5 \strokec5 =\cf7 \strokec7 "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf8 \strokec8 <!-- Google Fonts -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 link\cf4 \strokec4  \cf6 \strokec6 href\cf5 \strokec5 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"\cf4 \strokec4  \cf6 \strokec6 rel\cf5 \strokec5 =\cf7 \strokec7 "stylesheet"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cb1 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 script\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         tailwind\cf5 \strokec5 .\cf4 \strokec4 config \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             theme\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 extend\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                     colors\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         sakura\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 50\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#fff5f6'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 100\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#ffebeeff'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 200\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#ffd1da'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 300\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#ffa3b5'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 400\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#ff6b8b'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 500\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#f43f72'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 600\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#e11d59'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             dark\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#5c1b2c'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3                         spring\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 50\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#f0fdf4'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 100\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#dcfce7'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 200\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#bbf7d0'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 500\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#22c55e'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                             \cf6 \strokec6 600\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '#16a34a'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3                     fontFamily\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         sans\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 [\cf7 \strokec7 'Noto Sans TC'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 'sans-serif'\cf5 \strokec5 ],\cf4 \cb1 \strokec4 \
+\cb3                         serif\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 [\cf7 \strokec7 'Playfair Display'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 'serif'\cf5 \strokec5 ],\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 script\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 style\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf8 \strokec8 /* Glassmorphism styling & Custom animations */\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .glass-panel\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 background:\cf4 \strokec4  \cf7 \strokec7 rgba(23\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 23\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 37\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.7)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 backdrop-filter:\cf4 \strokec4  \cf7 \strokec7 blur(12px)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 -webkit-backdrop-filter:\cf4 \strokec4  \cf7 \strokec7 blur(12px)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 border:\cf4 \strokec4  \cf7 \strokec7 1px\cf4 \strokec4  \cf7 \strokec7 solid\cf4 \strokec4  \cf7 \strokec7 rgba(255\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 163\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 181\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.2)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .text-glow-sakura\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 text-shadow:\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 10px\cf4 \strokec4  \cf7 \strokec7 rgba(255\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 107\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 139\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.6)\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 20px\cf4 \strokec4  \cf7 \strokec7 rgba(255\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 107\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 139\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.3)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .text-glow-green\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 text-shadow:\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 10px\cf4 \strokec4  \cf7 \strokec7 rgba(34\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 197\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 94\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.6)\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 0\cf4 \strokec4  \cf7 \strokec7 20px\cf4 \strokec4  \cf7 \strokec7 rgba(34\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 197\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 94\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.3)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cb1 \
+\cb3         \cf8 \strokec8 /* Custom scrollbar */\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 ::-webkit-scrollbar\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 width:\cf4 \strokec4  \cf7 \strokec7 6px\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 ::-webkit-scrollbar-track\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 background:\cf4 \strokec4  \cf7 \strokec7 rgba(15\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 23\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 42\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.5)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 ::-webkit-scrollbar-thumb\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 background:\cf4 \strokec4  \cf7 \strokec7 rgba(255\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 107\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 139\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.4)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 border-radius:\cf4 \strokec4  \cf7 \strokec7 3px\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 ::-webkit-scrollbar-thumb:hover\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 background:\cf4 \strokec4  \cf7 \strokec7 rgba(255\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 107\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 139\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 0.6)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 /* Flower stem growth keyframes */\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 @keyframes\cf4 \strokec4  \cf7 \strokec7 stemGrow\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf7 \strokec7 0%\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \strokec4  \cf6 \strokec6 stroke-dashoffset:\cf4 \strokec4  \cf7 \strokec7 100\cf5 \strokec5 ;\cf4 \strokec4  \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf7 \strokec7 100%\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \strokec4  \cf6 \strokec6 stroke-dashoffset:\cf4 \strokec4  \cf7 \strokec7 0\cf5 \strokec5 ;\cf4 \strokec4  \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .stem-path\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 stroke-dasharray:\cf4 \strokec4  \cf7 \strokec7 100\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 stroke-dashoffset:\cf4 \strokec4  \cf7 \strokec7 100\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 animation:\cf4 \strokec4  \cf7 \strokec7 stemGrow\cf4 \strokec4  \cf7 \strokec7 2s\cf4 \strokec4  \cf7 \strokec7 ease-out\cf4 \strokec4  \cf7 \strokec7 forwards\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cb1 \
+\cb3         \cf8 \strokec8 /* Floating animations for petals and interface elements */\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 @keyframes\cf4 \strokec4  \cf7 \strokec7 floatSlow\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf7 \strokec7 0%\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 100%\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \strokec4  \cf6 \strokec6 transform:\cf4 \strokec4  \cf7 \strokec7 translateY(0px)\cf4 \strokec4  \cf7 \strokec7 rotate(0deg)\cf5 \strokec5 ;\cf4 \strokec4  \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf7 \strokec7 50%\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \strokec4  \cf6 \strokec6 transform:\cf4 \strokec4  \cf7 \strokec7 translateY(-8px)\cf4 \strokec4  \cf7 \strokec7 rotate(3deg)\cf5 \strokec5 ;\cf4 \strokec4  \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .float-element\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 animation:\cf4 \strokec4  \cf7 \strokec7 floatSlow\cf4 \strokec4  \cf7 \strokec7 6s\cf4 \strokec4  \cf7 \strokec7 ease-in-out\cf4 \strokec4  \cf7 \strokec7 infinite\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 /* Background overlay */\cf4 \cb1 \strokec4 \
+\cb3         \cf2 \strokec2 .spring-bg-gradient\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf6 \strokec6 background:\cf4 \strokec4  \cf7 \strokec7 radial-gradient(circle\cf4 \strokec4  \cf7 \strokec7 at\cf4 \strokec4  \cf7 \strokec7 50%\cf4 \strokec4  \cf7 \strokec7 50%\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 #1e111d\cf4 \strokec4  \cf7 \strokec7 0%\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 #0d0611\cf4 \strokec4  \cf7 \strokec7 100%)\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 style\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3 \strokec5 </\cf2 \strokec2 head\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cf5 \cb3 \strokec5 <\cf2 \strokec2 body\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "spring-bg-gradient text-slate-100 min-h-screen font-sans relative overflow-x-hidden"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3     \cf8 \strokec8 <!-- Interactive Canvas for Sakura Petals -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 canvas\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "sakura-canvas"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "absolute top-0 left-0 w-full h-full pointer-events-none z-0"\cf5 \strokec5 ></\cf2 \strokec2 canvas\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3     \cf8 \strokec8 <!-- Header Section -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 header\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "relative z-10 border-b border-sakura-200/20 glass-panel py-5 px-6 sticky top-0"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center gap-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-14 h-14 bg-gradient-to-tr from-sakura-400 to-amber-300 rounded-full flex items-center justify-center text-3xl shadow-lg shadow-sakura-500/30"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \uc0\u55356 \u57144 \cb1 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-sakura-500/20 text-sakura-300 text-xs px-2.5 py-0.5 rounded-full border border-sakura-400/30 font-semibold tracking-wide"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \uc0\u26149 \u22825 \u20358 \u20102 \u29305 \u21029 \u29256  \u55356 \u57144 \cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-spring-200 bg-spring-500/10 px-2 py-0.5 rounded-full border border-spring-500/20"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-seedling mr-1"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4 CDP \uc0\u25976 \u25818 \u39493 \u21205 \cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 h1\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xl md:text-2xl font-black text-white tracking-tight mt-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \uc0\u26149 \u26262 \u33457 \u38283 \u65306 AI \u26371 \u21729 \u22238 \u36092 \u38928 \u28204 \u33287 \u31934 \u28310 \u34892 \u37559 \u20114 \u21205 \u27801 \u30418 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 h1\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf8 \strokec8 <!-- Live stats summary -->\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center gap-6 text-sm text-slate-300"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-right hidden sm:block"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u30070 \u21069 \u27169 \u25836 \u23560 \u26696 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-medium text-white"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26371 \u21729 \u19979 \u26376 \u22238 \u36092 \u31934 \u28310 \u30332 \u21048 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "h-8 w-px bg-slate-700 hidden sm:block"\cf5 \strokec5 ></\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "inline-flex h-3 w-3 rounded-full bg-spring-500 animate-pulse"\cf5 \strokec5 ></\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-medium"\cf5 \strokec5 >\cf4 \strokec4 TONY \uc0\u32769 \u24107  AI \u32218 \u19978 \u39015 \u21839 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 header\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 main\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "relative z-10 max-w-7xl mx-auto px-4 py-8 lg:px-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cb1 \
+\cb3         \cf8 \strokec8 <!-- Original Blueprint Reference Banner -->\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "mb-8 p-5 rounded-2xl border border-sakura-300/20 bg-gradient-to-r from-sakura-dark/40 via-slate-900/80 to-slate-900/80 shadow-xl relative overflow-hidden"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "absolute -right-10 -top-10 text-9xl text-sakura-200/5 select-none pointer-events-none"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 h4\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-md font-bold text-sakura-200 mb-2 flex items-center"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-list-check mr-2"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4 TONY \uc0\u32769 \u24107 \u30340  AI \u21407 \u22987 \u34253 \u22294 \u35373 \u23450 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 h4\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-300 max-w-4xl leading-relaxed"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \uc0\u37341 \u23565 \u24744 \u19978 \u20659 \u30340  \cf5 \strokec5 <\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4 \uc0\u12300 \u38928 \u28204 \u21738 \u20123 \u26371 \u21729 \u19979 \u20491 \u26376 \u26368 \u26377 \u21487 \u33021 \u22238 \u36092 \u65292 \u31934 \u28310 \u30332 \u36865 \u20778 \u24800 \u21048 \u12301 \cf5 \strokec5 </\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4  \uc0\u34253 \u22294 \u65292 \u25105 \u20497 \u21033 \u29992  R\u65288 \u36817 \u24230 \u65289 \u12289 F\u65288 \u38971 \u24230 \u65289 \u12289 M\u65288 \u37329 \u38989 \u65289 \u33287  APP \u34892 \u28858 \u36556 \u36321 \u65292 \u22312 \u27492 \u27801 \u30418 \u20013 \u28858 \u24744 \u23526 \u29694 \u21205 \u24907 \u31934 \u28310 \u38928 \u28204 \u12290 \u25645 \u37197 \u26149 \u22825 \u23560 \u23660 \u35222 \u35258 \u65292 \u35731 \u25976 \u25818 \u33287 \u27387 \u33457 \u19968 \u21516 \u32187 \u25918 \u65281 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "toggleBlueprintInfo()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs bg-sakura-400/15 hover:bg-sakura-400/25 text-sakura-200 border border-sakura-400/30 px-3 py-2 rounded-lg transition-all shrink-0"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-circle-info mr-1"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u23637 \u38283 \u35443 \u32048 \u34253 \u22294 \u40670 \u35413 \cb1 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 <!-- Expandable Blueprint Diagnostics -->\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "blueprint-details"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "hidden mt-4 pt-4 border-t border-slate-800 text-xs text-slate-300 space-y-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "grid grid-cols-1 md:grid-cols-3 gap-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-950/60 p-3 rounded-xl border border-slate-800"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h5\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-bold text-sakura-300 mb-1"\cf5 \strokec5 ><\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-thumbs-up mr-1 text-green-400"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u34253 \u22294 \u20778 \u40670 \cf5 \strokec5 </\cf2 \strokec2 h5\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 ul\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "list-disc list-inside space-y-1 text-slate-400"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u21839 \u38988 \u23450 \u32681 \u28165 \u26224 \u65292 \u26997 \u20855 \u21830 \u26989 \u20729 \u20540 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u32080 \u21512 \u27511 \u21490 \u20132 \u26131 \u33287 APP\u22810 \u32173 \u24230 \u34892 \u28858 \u36039 \u26009 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u34892 \u21205 \u35215 \u21123 \u21512 \u29702 \u65292 \u20381 \u25818 \u27231 \u29575 \u39640 \u20302 \u20998 \u32026 \u30332 \u21048 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 ul\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-950/60 p-3 rounded-xl border border-slate-800"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h5\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-bold text-amber-300 mb-1"\cf5 \strokec5 ><\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-triangle-exclamation mr-1 text-amber-400"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u21487 \u20778 \u21270 \u30171 \u40670 \cf5 \strokec5 </\cf2 \strokec2 h5\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 ul\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "list-disc list-inside space-y-1 text-slate-400"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u38656 \u26356 \u20855 \u39636 \u37327 \u21270 \u34892 \u28858 \u25976 \u25818 \u65288 \u29305 \u24501 \u24037 \u31243 \u65289 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26410 \u32771 \u24942 \u26371 \u21729 \u29983 \u21629 \u36913 \u26399 \u33287 \u21830 \u21697 \u21697 \u38917 \u20559 \u22909 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u32570 \u23569 \u20778 \u24800 \u21048 \u30340 \u21453 \u39243 \u33287 \u38281 \u29872 \u23416 \u32722 \u27231 \u21046 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 ul\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-950/60 p-3 rounded-xl border border-slate-800"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h5\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-bold text-spring-300 mb-1"\cf5 \strokec5 ><\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-wand-magic-sparkles mr-1 text-spring-400"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  TONY \uc0\u32769 \u24107 \u24314 \u35696 \cf5 \strokec5 </\cf2 \strokec2 h5\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 ul\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "list-disc list-inside space-y-1 text-slate-400"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u24341 \u20837  R\u12289 F\u12289 M \u19977 \u32173 \u24230 \u36914 \u34892 \u22238 \u36092 \u28507 \u21147 \u20998 \u32026 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u24314 \u31435 \u31777 \u26131 \u23458 \u25142 \u25976 \u25818 \u24179 \u21488  (CDP) \u25972 \u21512 \u36039 \u26009 \cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \strokec4 \uc0\u20018 \u25509  LINE OA (\u34892 \u37559 \u30332 \u21048 ) \u33287  POS (\u26680 \u37559 \u38281 \u29872 )\cf5 \strokec5 </\cf2 \strokec2 li\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 ul\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "grid grid-cols-1 lg:grid-cols-12 gap-8"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 <!-- Left Side: Interactive Simulator & Database (Columns: 7) -->\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "lg:col-span-7 space-y-8"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 \cf8 \strokec8 <!-- Section 1: Customer Database (CDP) -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "glass-panel rounded-3xl p-6 shadow-2xl relative overflow-hidden"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "absolute -left-16 -top-16 w-32 h-32 bg-spring-500/5 rounded-full blur-2xl"\cf5 \strokec5 ></\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center justify-between mb-5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h3\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-lg font-bold text-white flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-spring-400 text-lg"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57137 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4  CDP \uc0\u26149 \u23395 \u26371 \u21729 \u21363 \u26178 \u36039 \u26009 \u24235 \cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 h3\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400 bg-slate-900/80 px-2 py-1 rounded-md"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             5 \uc0\u20301 \u26149 \u23395 \u39080 \u26684 \u27169 \u25836 \u39015 \u23458 \cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Member list -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "grid grid-cols-1 sm:grid-cols-5 gap-3 mb-4"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "member-cards-container"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf8 \strokec8 <!-- Dynamic injected card list -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Quick explanation -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400 flex items-center gap-1.5 bg-slate-950/40 p-3 rounded-xl border border-slate-800/60"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-lightbulb text-amber-300 text-sm"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 \uc0\u40670 \u36984 \u19978 \u26041 \u27169 \u25836 \u26371 \u21729 \u65292 \u21487 \u19968 \u37749 \u36617 \u20837 \u20854 \u30495 \u23526 \u30340  RFM \u33287  APP \u34892 \u28858 \u65292 \u35264 \u23519 \u20854 \u22312 \u26149 \u23395 \u38928 \u28204 \u27169 \u22411 \u19979 \u30340 \u12300 \u38283 \u33457 \u25104 \u26524 \u12301 \u33287 \u23565 \u25033 \u34892 \u37559 \u25512 \u25773 \u65281 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 <!-- Section 2: RFM & Behavior Tuner Sandbox -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "glass-panel rounded-3xl p-6 shadow-2xl relative"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center justify-between mb-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h3\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-lg font-bold text-white flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-sakura-400"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4  \uc0\u26149 \u23395 \u38928 \u28204 \u25351 \u27161 \u24494 \u35519 \u27801 \u30418  (RFM \u27169 \u22411 )\cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 h3\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "resetToDefault()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-sakura-300 hover:text-sakura-200 flex items-center gap-1 transition-all"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-rotate-left"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u37325 \u35373 \u25976 \u20540 \cb1 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "space-y-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf8 \strokec8 <!-- R (Recency) -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between items-center mb-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 label\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-sm font-semibold text-slate-200 flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-5 h-5 rounded-full bg-rose-500/10 text-rose-400 flex items-center justify-center text-xs"\cf5 \strokec5 >\cf4 \strokec4 R\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \uc0\u26368 \u36817 \u19968 \u27425 \u36092 \u36023  (Recency)\cb1 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 label\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-bold px-2 py-0.5 rounded bg-rose-500/15 text-rose-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-recency-text"\cf5 \strokec5 >\cf4 \strokec4 30 \uc0\u22825 \u20839 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 input\cf4 \strokec4  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "range"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "param-recency"\cf4 \strokec4  \cf6 \strokec6 min\cf5 \strokec5 =\cf7 \strokec7 "1"\cf4 \strokec4  \cf6 \strokec6 max\cf5 \strokec5 =\cf7 \strokec7 "120"\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "15"\cf4 \strokec4  \cf6 \strokec6 oninput\cf5 \strokec5 =\cf7 \strokec7 "updatePredictor()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full accent-sakura-400 h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between text-[10px] text-slate-500 mt-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 \uc0\u21083 \u36023 \u19981 \u20037  (\u26997 \u39640 \u28507 \u21147 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 1 \uc0\u20491 \u26376 \u20197 \u19978 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 3 \uc0\u20491 \u26376 \u20197 \u19978  (\u27969 \u22833 \u38928 \u35686 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                         \cf8 \strokec8 <!-- F (Frequency) -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between items-center mb-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 label\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-sm font-semibold text-slate-200 flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-5 h-5 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xs"\cf5 \strokec5 >\cf4 \strokec4 F\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \uc0\u36817 \u19977 \u20491 \u26376 \u36092 \u36023 \u38971 \u29575  (Frequency)\cb1 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 label\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-bold px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-frequency-text"\cf5 \strokec5 >\cf4 \strokec4 5 \uc0\u27425 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 input\cf4 \strokec4  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "range"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "param-frequency"\cf4 \strokec4  \cf6 \strokec6 min\cf5 \strokec5 =\cf7 \strokec7 "0"\cf4 \strokec4  \cf6 \strokec6 max\cf5 \strokec5 =\cf7 \strokec7 "12"\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "6"\cf4 \strokec4  \cf6 \strokec6 oninput\cf5 \strokec5 =\cf7 \strokec7 "updatePredictor()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full accent-spring-500 h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between text-[10px] text-slate-500 mt-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 0 \uc0\u27425  (\u27785 \u30561 \u23458 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 2-3 \uc0\u27425  (\u27963 \u36493 \u20013 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 10+ \uc0\u27425  (\u36229 \u32026 \u24544 \u35488 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                         \cf8 \strokec8 <!-- M (Monetary) -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between items-center mb-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 label\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-sm font-semibold text-slate-200 flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-5 h-5 rounded-full bg-amber-500/10 text-amber-400 flex items-center justify-center text-xs"\cf5 \strokec5 >\cf4 \strokec4 M\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \uc0\u36817 \u19977 \u20491 \u26376 \u28040 \u36027 \u37329 \u38989  (Monetary)\cb1 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 label\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-bold px-2 py-0.5 rounded bg-amber-500/15 text-amber-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-monetary-text"\cf5 \strokec5 >\cf4 \strokec4 NT$ 4,500\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 input\cf4 \strokec4  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "range"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "param-monetary"\cf4 \strokec4  \cf6 \strokec6 min\cf5 \strokec5 =\cf7 \strokec7 "100"\cf4 \strokec4  \cf6 \strokec6 max\cf5 \strokec5 =\cf7 \strokec7 "15000"\cf4 \strokec4  \cf6 \strokec6 step\cf5 \strokec5 =\cf7 \strokec7 "100"\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "5000"\cf4 \strokec4  \cf6 \strokec6 oninput\cf5 \strokec5 =\cf7 \strokec7 "updatePredictor()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full accent-amber-500 h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between text-[10px] text-slate-500 mt-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 \uc0\u20302 \u21934 \u20729 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 NT$ 5,000 (\uc0\u20027 \u21147 \u23458 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 NT$ 15,000+ (\uc0\u22823 \u37329 \u20027 )\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                         \cf8 \strokec8 <!-- Behavioral Triggers -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "pt-4 border-t border-slate-800 grid grid-cols-1 md:grid-cols-2 gap-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between items-center mb-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 label\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-semibold text-slate-300 flex items-center gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-cart-shopping text-sakura-300"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u36092 \u29289 \u36554 \u26410 \u32080 \u24115  (\u36817 48h)\cb1 \
+\cb3                                     \cf5 \strokec5 </\cf2 \strokec2 label\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-semibold text-sakura-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-cart-text"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26159 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 select\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "param-cart"\cf4 \strokec4  \cf6 \strokec6 onchange\cf5 \strokec5 =\cf7 \strokec7 "updatePredictor()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-sakura-400"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 option\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "yes"\cf4 \strokec4  \cf6 \strokec6 selected\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26377 \u21152 \u20837 \u36092 \u29289 \u36554 \u26410 \u32080 \u24115  (\u21152 \u20998 \u38917 \u30446 )\cf5 \strokec5 </\cf2 \strokec2 option\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 option\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "no"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u28961 \u26410 \u32080 \u24115 \u36092 \u29289 \u36554 \cf5 \strokec5 </\cf2 \strokec2 option\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 select\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex justify-between items-center mb-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 label\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-semibold text-slate-300 flex items-center gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-eye text-spring-300"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u36817 \u26399  APP / \u32178 \u31449 \u28687 \u35261 \u38971 \u29575 \cb1 \
+\cb3                                     \cf5 \strokec5 </\cf2 \strokec2 label\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-semibold text-spring-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-browse-text"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u39640 \u38971 \u32321 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 select\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "param-browse"\cf4 \strokec4  \cf6 \strokec6 onchange\cf5 \strokec5 =\cf7 \strokec7 "updatePredictor()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-spring-400"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 option\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "high"\cf4 \strokec4  \cf6 \strokec6 selected\cf5 \strokec5 >\cf4 \strokec4 \uc0\u38750 \u24120 \u27963 \u36493  (\u27599 \u26085 \u28687 \u35261 )\cf5 \strokec5 </\cf2 \strokec2 option\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 option\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "medium"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u20598 \u29246 \u38364 \u27880  (\u27599 \u36913 \u30331 \u20837 )\cf5 \strokec5 </\cf2 \strokec2 option\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 option\cf4 \strokec4  \cf6 \strokec6 value\cf5 \strokec5 =\cf7 \strokec7 "low"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26997 \u23569 \u28687 \u35261  (\u19981 \u24120 \u38283 \u21855 )\cf5 \strokec5 </\cf2 \strokec2 option\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 select\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 <!-- Right Side: AI Predictor Result Visualizer & Push Simulator (Columns: 5) -->\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "lg:col-span-5 space-y-8"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 \cf8 \strokec8 <!-- Section 3: Visualizer & Flower Bloom simulation -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "glass-panel rounded-3xl p-6 shadow-2xl relative flex flex-col items-center"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 h3\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-md font-bold text-white mb-2 self-start flex items-center gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-wand-magic-sparkles text-sakura-300"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  AI \uc0\u22238 \u36092 \u27231 \u29575 \u33287 \u26149 \u24847 \u38283 \u33457 \u38928 \u28204 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 h3\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400 self-start mb-6"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u25976 \u20540 \u36234 \u20778 \u30064 \u65292 \u26149 \u27877 \u35041 \u30340 \u31278 \u23376 \u23601 \u26371 \u36880 \u28472 \u38283 \u33457 \u32080 \u26524 \u21908 \u65281 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Dynamically Generated SVG Flower -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "relative w-48 h-48 bg-gradient-to-b from-sakura-dark/15 to-slate-900/80 rounded-full border border-sakura-300/10 flex items-center justify-center p-4 shadow-inner mb-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cb1 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 svg\cf4 \strokec4  \cf6 \strokec6 viewBox\cf5 \strokec5 =\cf7 \strokec7 "0 0 200 200"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full h-full"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf8 \strokec8 <!-- Soil base -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 path\cf4 \strokec4  \cf6 \strokec6 d\cf5 \strokec5 =\cf7 \strokec7 "M40,165 C70,158 130,158 160,165 C170,167 170,175 160,177 C130,182 70,182 40,177 C30,175 30,167 40,165 Z"\cf4 \strokec4  \cf6 \strokec6 fill\cf5 \strokec5 =\cf7 \strokec7 "#4a2c1b"\cf4 \strokec4  \cf5 \strokec5 />\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 path\cf4 \strokec4  \cf6 \strokec6 d\cf5 \strokec5 =\cf7 \strokec7 "M60,166 C90,162 110,162 140,166 C145,167 145,171 140,172 C110,175 90,175 60,172 C55,171 55,167 60,166 Z"\cf4 \strokec4  \cf6 \strokec6 fill\cf5 \strokec5 =\cf7 \strokec7 "#2d170b"\cf4 \strokec4  \cf5 \strokec5 />\cf4 \cb1 \strokec4 \
+\cb3                             \cb1 \
+\cb3                             \cf8 \strokec8 <!-- Dynamic Stem (height controlled by probability) -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 path\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "flower-stem"\cf4 \strokec4  \cf6 \strokec6 d\cf5 \strokec5 =\cf7 \strokec7 "M100,165 Q95,120 100,75"\cf4 \strokec4  \cf6 \strokec6 fill\cf5 \strokec5 =\cf7 \strokec7 "none"\cf4 \strokec4  \cf6 \strokec6 stroke\cf5 \strokec5 =\cf7 \strokec7 "#10b981"\cf4 \strokec4  \cf6 \strokec6 stroke-width\cf5 \strokec5 =\cf7 \strokec7 "4"\cf4 \strokec4  \cf6 \strokec6 stroke-linecap\cf5 \strokec5 =\cf7 \strokec7 "round"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "stem-path"\cf4 \strokec4  \cf5 \strokec5 />\cf4 \cb1 \strokec4 \
+\cb3                             \cb1 \
+\cb3                             \cf8 \strokec8 <!-- Dynamic Leaves -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 path\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "flower-leaf-left"\cf4 \strokec4  \cf6 \strokec6 d\cf5 \strokec5 =\cf7 \strokec7 "M100,130 C75,130 70,110 98,115"\cf4 \strokec4  \cf6 \strokec6 fill\cf5 \strokec5 =\cf7 \strokec7 "#34d399"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "transition-all duration-700"\cf4 \strokec4  \cf5 \strokec5 />\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 path\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "flower-leaf-right"\cf4 \strokec4  \cf6 \strokec6 d\cf5 \strokec5 =\cf7 \strokec7 "M100,110 C125,110 130,90 102,95"\cf4 \strokec4  \cf6 \strokec6 fill\cf5 \strokec5 =\cf7 \strokec7 "#059669"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "transition-all duration-700"\cf4 \strokec4  \cf5 \strokec5 />\cf4 \cb1 \strokec4 \
+\cb3                             \cb1 \
+\cb3                             \cf8 \strokec8 <!-- Dynamic Flower Petals (Blooming states) -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 g\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "flower-bloom"\cf4 \strokec4  \cf6 \strokec6 transform\cf5 \strokec5 =\cf7 \strokec7 "translate(100, 75)"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "transition-all duration-700"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf8 \strokec8 <!-- Default placeholder, replaced by JS based on prediction -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 g\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 svg\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                         \cf8 \strokec8 <!-- Float score overlay -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "absolute bottom-2 bg-slate-950/90 px-4 py-1.5 rounded-full border border-sakura-400/20 text-center"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u22238 \u36092 \u28507 \u21147 \u20540 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-lg font-black ml-1 text-sakura-300 text-glow-sakura"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "val-score-text"\cf5 \strokec5 >\cf4 \strokec4 0%\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Member Tier Banner & Description -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "tier-banner"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full text-center p-4 rounded-2xl border transition-all duration-500 mb-4"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 h4\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-md font-bold tracking-wide"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "tier-name-text"\cf5 \strokec5 >\cf4 \strokec4 --\cf5 \strokec5 </\cf2 \strokec2 h4\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-300 mt-1 leading-relaxed"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "tier-desc-text"\cf5 \strokec5 >\cf4 \strokec4 --\cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "simulateLinePush()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full bg-gradient-to-r from-sakura-400 to-sakura-500 hover:from-sakura-500 hover:to-sakura-600 text-white text-sm font-bold py-3 rounded-xl shadow-lg shadow-sakura-500/20 active:scale-95 transition-all flex items-center justify-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-brands fa-line text-lg"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u30332 \u36865 \u26149 \u27387 \u38480 \u23450  LINE \u20491 \u20154 \u21270 \u20778 \u24800 \u21048 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 <!-- Section 4: LINE Smartphone Push Simulator -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "glass-panel rounded-3xl p-6 shadow-2xl relative"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 h3\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-md font-bold text-white mb-4 flex items-center gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-mobile-screen-button text-slate-400"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  LINE \uc0\u34892 \u21205 \u25512 \u25773 \u27169 \u25836 \u22120 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 h3\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cb1 \
+\cb3                     \cf8 \strokec8 <!-- Phone body frame -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "mx-auto w-full max-w-[280px] aspect-[9/18] bg-slate-950 rounded-[36px] p-3 border-4 border-slate-800 shadow-2xl relative overflow-hidden flex flex-col"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf8 \strokec8 <!-- Camera Notch -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-24 h-4 bg-slate-800 mx-auto rounded-full mb-3 shrink-0 flex items-center justify-center"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-2 h-2 bg-slate-900 rounded-full"\cf5 \strokec5 ></\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                         \cf8 \strokec8 <!-- LINE App Area -->\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex-1 bg-slate-900 rounded-[24px] overflow-hidden flex flex-col relative text-[11px] text-slate-300"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf8 \strokec8 <!-- LINE Header -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-[#2c3e50] py-1.5 px-3 flex justify-between items-center text-white shrink-0"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-bold flex items-center gap-1"\cf5 \strokec5 ><\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-brands fa-line text-green-400 text-xs"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u21697 \u29260 \u29983 \u27963 \u39208 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[9px] text-slate-300"\cf5 \strokec5 ><\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-wifi"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-battery-three-quarters ml-1"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 ></\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                             \cf8 \strokec8 <!-- LINE Chat Messages Container -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex-1 p-2 space-y-3 overflow-y-auto"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "line-chat-box"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[9px] text-center text-slate-500 my-1"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u19979 \u21320  2:33\cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cb1 \
+\cb3                                 \cf8 \strokec8 <!-- Brand Avatar & Bubble -->\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-start gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-6 h-6 bg-sakura-400/20 rounded-full border border-sakura-300/30 flex items-center justify-center text-[10px] shrink-0"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "space-y-1.5 max-w-[85%]"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[9px] text-slate-400"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u21697 \u29260 \u34892 \u37559  AI \u21161 \u25163  (TONY)\cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-800 text-slate-100 p-2.5 rounded-r-xl rounded-bl-xl leading-relaxed text-[10px]"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "line-msg-text"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                             \uc0\u27491 \u22312 \u20998 \u26512 \u24744 \u30340 \u28040 \u36027 \u32722 \u24931 ... \u28858 \u24744 \u28310 \u20633 \u26149 \u23395 \u27387 \u33457 \u29305 \u20856 \u20013  \u55356 \u57144 \cb1 \
+\cb3                                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                                 \cf8 \strokec8 <!-- Coupon Rich Card -->\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "line-coupon-card"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "hidden ml-7 bg-slate-950 rounded-xl border border-sakura-400/20 overflow-hidden shadow-lg animate-fade-in"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-gradient-to-r from-sakura-400 to-sakura-500 p-2.5 text-white"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-black text-xs tracking-wide text-center"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "coupon-title"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26149 \u27387 \u28961 \u38272 \u27323 \u25240 \u25187 \u21048 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[8px] text-center opacity-90"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "coupon-subtitle"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u23560 \u23660 \u26044 \u24744 \u30340 \u26149 \u26262 \u22238 \u39243 \u31150 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "p-2.5 bg-slate-900 text-center space-y-1.5 border-t border-slate-800"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-black text-sakura-300"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "coupon-value"\cf5 \strokec5 >\cf4 \strokec4 NT$ 200 \uc0\u25240 \u25269 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[8px] text-slate-400"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "coupon-exp"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26377 \u25928 \u26399 \u38480 \u65306 \u30332 \u36865 \u26085 \u36215  14 \u22825 \u20839 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[8px] text-left text-slate-300 border-t border-slate-800/60 pt-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                             \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-semibold text-sakura-200 mb-0.5"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144  \u26149 \u23395 \u23560 \u23660 \u25512 \u34214 \u21830 \u21697 \u65306 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                             \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "coupon-recommend-item"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-slate-400 italic"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u31934 \u36984 \u26149 \u23395 \u35703 \u29702 \u32068 \u21512 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                         \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full bg-slate-800 text-[9px] font-bold py-1.5 rounded text-white border border-slate-700 flex items-center justify-center gap-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                             \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-download text-[8px]"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u31435 \u21363 \u38936 \u21462 \cb1 \
+\cb3                                         \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cb1 \
+\cb3                             \cf8 \strokec8 <!-- LINE Footer input -->\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-950 p-1.5 flex items-center gap-1 shrink-0 border-t border-slate-800"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-bars text-slate-500 px-1"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex-1 bg-slate-900 rounded-full py-1 px-3 text-[9px] text-slate-500"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                     \uc0\u35531 \u40670 \u25802 \u20778 \u24800 \u21048 \u38936 \u21462 ...\cb1 \
+\cb3                                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-regular fa-face-smile text-slate-500 px-1"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 <!-- TONY \uc0\u32769 \u24107 \u30340  AI \u35566 \u35426 \u23460  (Integrating Gemini 2.5 API with instructions) -->\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "mt-12 glass-panel rounded-3xl p-6 lg:p-8 shadow-2xl relative overflow-hidden"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "absolute -right-24 -bottom-24 w-48 h-48 bg-sakura-500/5 rounded-full blur-3xl"\cf5 \strokec5 ></\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-5 mb-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 h3\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xl font-black text-white flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-sakura-300 text-glow-sakura text-2xl"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55357 \u56492 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4  TONY \uc0\u32769 \u24107 \u30340 \u26149 \u23395  AI \u34892 \u21205 \u35566 \u35426 \u23460 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 h3\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400 mt-1"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u37341 \u23565 \u26412 \u20221  AI \u26371 \u21729 \u22238 \u36092 \u38928 \u28204 \u33287 \u30332 \u21048 \u34253 \u22294 \u65292 \u30452 \u25509 \u22312 \u27492 \u33287 \u32218 \u19978  AI \u39015 \u21839  TONY \u36914 \u34892 \u35566 \u35426 \u23565 \u35441 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 span\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs text-slate-400"\cf5 \strokec5 >\cf4 \strokec4 Gemini 2.5 API \uc0\u37329 \u38000  (\u36984 \u22635 ):\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 input\cf4 \strokec4  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "password"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "gemini-key"\cf4 \strokec4  \cf6 \strokec6 placeholder\cf5 \strokec5 =\cf7 \strokec7 "\uc0\u30041 \u31354 \u20351 \u29992 \u38928 \u35373 \u26381 \u21209 "\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-sakura-400 w-44"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 <!-- Chat screen -->\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "grid grid-cols-1 lg:grid-cols-12 gap-6"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 <!-- Preset suggested questions -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "lg:col-span-4 space-y-3"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-xs font-bold text-sakura-300 uppercase tracking-wider mb-2 flex items-center gap-1"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-wand-magic-sparkles"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \uc0\u25512 \u34214 \u35566 \u35426 \u20027 \u38988 \u65306 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "askPresetQuestion('\uc0\u26412 \u34253 \u22294 \u24314 \u35696 \u24314 \u31435 \u12300 \u23458 \u25142 \u25976 \u25818 \u24179 \u21488  (CDP)\u12301 \u65292 \u22312 \u26149 \u22825 \u27387 \u33457 \u23395 \u65292 \u25105 \u20497 \u35442 \u22914 \u20309 \u26368 \u24555 \u36895 \u12289 \u20302 \u25104 \u26412 \u22320 \u25972 \u21512  POS \u20132 \u26131 \u36039 \u26009 \u33287  LINE APP \u34892 \u28858 \u25976 \u25818 \u65311 ')"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full text-left text-xs bg-slate-950/40 hover:bg-sakura-400/10 border border-slate-800 hover:border-sakura-400/30 p-3 rounded-xl transition-all duration-300 text-slate-300 leading-relaxed block"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \uc0\u55357 \u56481  \cf5 \strokec5 <\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4 CDP \uc0\u26149 \u23395 \u25972 \u21512 \u65306 \cf5 \strokec5 </\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4  \uc0\u22914 \u20309 \u24555 \u36895 \u19988 \u20302 \u25104 \u26412 \u22320 \u25972 \u21512  POS \u36039 \u26009 \u33287  LINE \u34892 \u21205 \u36556 \u36321 \u65311 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "askPresetQuestion('\uc0\u23565 \u26044 \u20320 \u40670 \u35413 \u25552 \u21040 \u30340 \u12300 \u20908 \u30496 \u32026 \u23458 \u25142  (\u20302 \u22238 \u36092 \u27785 \u30561 \u23458 )\u12301 \u65292 \u38500 \u20102 \u39640 \u38989 \u28961 \u38272 \u27323 \u21048 \u65292 \u26377 \u27794 \u26377 \u36969 \u21512 \u26149 \u20998 /\u28165 \u26126 \u31680 \u27683 \u30340 \u12300 \u28331 \u24773 \u21914 \u37266 \u12301 \u21109 \u24847 \u34892 \u37559 \u40670 \u23376 \u33287 \u25512 \u34214 \u21830 \u21697 \u32068 \u21512 \u65311 ')"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full text-left text-xs bg-slate-950/40 hover:bg-sakura-400/10 border border-slate-800 hover:border-sakura-400/30 p-3 rounded-xl transition-all duration-300 text-slate-300 leading-relaxed block"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \uc0\u55357 \u56481  \cf5 \strokec5 <\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4 \uc0\u27785 \u30561 \u23458 \u21914 \u37266 \u31574 \u30053 \u65306 \cf5 \strokec5 </\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4  \uc0\u26149 \u23395 \u28331 \u24773 \u21914 \u37266 \u30340 \u21109 \u24847 \u34892 \u37559 \u26041 \u26696 \u65311 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "askPresetQuestion('\uc0\u35201 \u36991 \u20813 \u21934 \u32020 \u32102 \u22823 \u38989 \u25240 \u25187 \u36896 \u25104 \u39640 \u25104 \u26412 \u65292 \u22914 \u20309 \u35373 \u35336 \u12300 \u20778 \u24800 \u21048 \u20351 \u29992 \u29575 /\u26680 \u37559 \u29575 \u12301 \u30340 \u38281 \u29872 \u36861 \u36452 \u27231 \u21046 \u65311 POS \u31471 \u35442 \u24590 \u40636 \u20570 \u26680 \u37559 \u22238 \u20659 \u65292 \u20197 \u19981 \u26039 \u26356 \u26032 \u26410 \u20358 \u30340  AI \u27169 \u22411 \u65311 ')"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-full text-left text-xs bg-slate-950/40 hover:bg-sakura-400/10 border border-slate-800 hover:border-sakura-400/30 p-3 rounded-xl transition-all duration-300 text-slate-300 leading-relaxed block"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \uc0\u55357 \u56481  \cf5 \strokec5 <\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4 \uc0\u20778 \u24800 \u21048 \u26680 \u37559 \u38281 \u29872 \u65306 \cf5 \strokec5 </\cf2 \strokec2 strong\cf5 \strokec5 >\cf4 \strokec4  \uc0\u22914 \u20309 \u33853 \u23526  POS \u25976 \u25818 \u36861 \u36452 \u65292 \u20006 \u25345 \u32396 \u26356 \u26032 \u38928 \u28204 \u27169 \u22411 \u65311 \cb1 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 <!-- Live Chat Terminal -->\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "lg:col-span-8 flex flex-col h-[320px] bg-slate-950/60 rounded-2xl border border-slate-800 overflow-hidden"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf8 \strokec8 <!-- Chat logs -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "ai-chat-logs"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex-1 p-4 space-y-4 overflow-y-auto text-xs leading-relaxed"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex items-start gap-2.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "w-7 h-7 bg-sakura-400/15 rounded-full border border-sakura-300/30 flex items-center justify-center shrink-0"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-900 border border-slate-800 p-3 rounded-xl text-slate-200 max-w-[90%]"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "font-bold text-sakura-300 mb-1"\cf5 \strokec5 >\cf4 \strokec4 TONY \uc0\u32769 \u24107  \u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \uc0\u21704 \u22217 \u65281 \u25105 \u26159  TONY \u32769 \u24107 \u65292 \u30475 \u21040 \u24744 \u30340 \u26149 \u23395 \u26371 \u21729 \u22238 \u36092 \u38928 \u28204 \u27169 \u22411 \u27491 \u22312 \u34028 \u21187 \u36939 \u20316 \u65292 \u25105 \u24863 \u21040 \u28961 \u27604 \u33288 \u22894 \u65281 \u55356 \u57144 \cf5 \strokec5 <\cf2 \strokec2 br\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                                 \uc0\u25105 \u20497 \u22312 \u21407 \u22987 \u34253 \u22294 \u20013 \u35342 \u35542 \u20102 \u38364 \u26044  **\u12300 \u26178 \u38291 \u31383 \u21475 \u12289 \u34892 \u28858 \u25976 \u25818 \u37327 \u21270 \u12289 RFM \u28507 \u21147 \u20998 \u32026 \u12289 CDP \u24314 \u31435 \u12289 LINE / POS \u25972 \u21512 \u12289 \u25490 \u29677 \u27770 \u31574 \u25903 \u25588 \u12301 ** \u31561 \u38364 \u37749 \u35201 \u40670 \u12290 \u24744 \u24819 \u28145 \u20837 \u35426 \u21839 \u21738 \u19968 \u22602 \u30340 \u33853 \u22320 \u22519 \u34892 \u32048 \u31680 \u65292 \u25110 \u38656 \u35201 \u25105 \u28858 \u24744 \u33126 \u21147 \u28608 \u30442 \u26032 \u30340 \u26149 \u26085 \u20419 \u37559 \u34892 \u37559 \u26041 \u26696 \u21602 \u65311 \cb1 \
+\cb3                             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Loader (Hidden by default) -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "chat-loader"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "hidden px-4 py-2 bg-slate-900 border-t border-slate-800 flex items-center gap-2 text-xs text-sakura-300"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-spinner animate-spin"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 TONY \uc0\u32769 \u24107 \u27491 \u22312 \u28858 \u24744 \u26149 \u26085 \u24605 \u32173 \u30332 \u24819 \u20013 ...\cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf8 \strokec8 <!-- Input bar -->\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-slate-950 p-3 border-t border-slate-800 flex items-center gap-2"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 input\cf4 \strokec4  \cf6 \strokec6 type\cf5 \strokec5 =\cf7 \strokec7 "text"\cf4 \strokec4  \cf6 \strokec6 id\cf5 \strokec5 =\cf7 \strokec7 "user-chat-input"\cf4 \strokec4  \cf6 \strokec6 placeholder\cf5 \strokec5 =\cf7 \strokec7 "\uc0\u21521  TONY \u32769 \u24107 \u35531 \u25945 \u24744 \u30340  AI \u34253 \u22294 \u21839 \u38988 ..."\cf4 \strokec4  \cf6 \strokec6 onkeydown\cf5 \strokec5 =\cf7 \strokec7 "if(event.key === 'Enter') sendUserQuery()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "flex-1 bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-slate-200 focus:outline-none focus:border-sakura-400 placeholder-slate-500"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 <\cf2 \strokec2 button\cf4 \strokec4  \cf6 \strokec6 onclick\cf5 \strokec5 =\cf7 \strokec7 "sendUserQuery()"\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "bg-sakura-500 hover:bg-sakura-600 active:scale-95 text-white font-bold px-4 py-2.5 rounded-xl transition-all text-xs flex items-center gap-1.5"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                             \cf5 \strokec5 <\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4 \uc0\u35566 \u35426 \cf5 \strokec5 </\cf2 \strokec2 span\cf5 \strokec5 >\cf4 \strokec4  \cf5 \strokec5 <\cf2 \strokec2 i\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "fa-solid fa-paper-plane"\cf5 \strokec5 ></\cf2 \strokec2 i\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 </\cf2 \strokec2 button\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 main\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 footer\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "relative z-10 mt-16 border-t border-slate-800/80 bg-slate-950 py-8 px-6 text-center text-xs text-slate-500"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 <\cf2 \strokec2 div\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "max-w-7xl mx-auto space-y-3"\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-slate-400"\cf5 \strokec5 >\cf4 \strokec4 \uc0\u55356 \u57144  \u33836 \u29289 \u24489 \u29990 \u65292 \u26149 \u24847 \u30414 \u28982  \'97 \u35731  AI \u25216 \u34899 \u28858 \u24744 \u30340 \u21697 \u29260 \u26371 \u21729 \u32147 \u29151 \u28748 \u27880 \u34028 \u21187 \u29983 \u27231  \u55356 \u57144 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \strokec4 \uc0\u26412 \u20114 \u21205 \u32178 \u38913 \u23559 \u12298 \u38928 \u28204 \u21738 \u20123 \u26371 \u21729 \u19979 \u20491 \u26376 \u26368 \u26377 \u21487 \u33021 \u22238 \u36092 \u12299 AI \u34892 \u21205 \u34253 \u22294 \u34701 \u20837  TONY \u32769 \u24107 \u32147 \u20856 \u40670 \u35413 \u31934 \u39635 \cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 <\cf2 \strokec2 p\cf4 \strokec4  \cf6 \strokec6 class\cf5 \strokec5 =\cf7 \strokec7 "text-[10px] text-slate-600"\cf5 \strokec5 >\cf4 \strokec4 &copy; 2026 \uc0\u29983 \u27963 \u29986 \u26989  AI \u25033 \u29992 \u35215 \u21123 \u33287 \u31934 \u28310 \u34892 \u37559 \u27801 \u30418 \u31995 \u32113 . All rights reserved.\cf5 \strokec5 </\cf2 \strokec2 p\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 </\cf2 \strokec2 div\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 footer\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\
+\cb3     \cf8 \strokec8 <!-- Interactive script implementation -->\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 <\cf2 \strokec2 script\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cb3         \cf8 \strokec8 // 1. Sakura canvas engine\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  canvas \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'sakura-canvas'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  ctx \cf5 \strokec5 =\cf4 \strokec4  canvas\cf5 \strokec5 .\cf4 \strokec4 getContext\cf5 \strokec5 (\cf7 \strokec7 '2d'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 let\cf4 \strokec4  width \cf5 \strokec5 =\cf4 \strokec4  canvas\cf5 \strokec5 .\cf4 \strokec4 width \cf5 \strokec5 =\cf4 \strokec4  window\cf5 \strokec5 .\cf4 \strokec4 innerWidth\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 let\cf4 \strokec4  height \cf5 \strokec5 =\cf4 \strokec4  canvas\cf5 \strokec5 .\cf4 \strokec4 height \cf5 \strokec5 =\cf4 \strokec4  window\cf5 \strokec5 .\cf4 \strokec4 innerHeight\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  petals \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 [];\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  petalCount \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 45\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 class\cf4 \strokec4  \cf2 \strokec2 Petal\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 constructor\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 reset\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 y \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  height\cf5 \strokec5 ;\cf4 \strokec4  \cf8 \strokec8 // initial spread\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3             reset\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 x \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  width\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 y \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 -\cf6 \strokec6 10\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 size \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 8\cf4 \strokec4  \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 speedY \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 0.8\cf4 \strokec4  \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 0.4\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 speedX \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 0.5\cf4 \strokec4  \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 0.2\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 angle \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 360\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 spinSpeed \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 1.5\cf4 \strokec4  \cf5 \strokec5 -\cf4 \strokec4  \cf6 \strokec6 0.75\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 opacity \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 random\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 0.4\cf4 \strokec4  \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 0.5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3             update\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 y \cf5 \strokec5 +=\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 speedY\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 x \cf5 \strokec5 +=\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 speedX \cf5 \strokec5 +\cf4 \strokec4  wind\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 angle \cf5 \strokec5 +=\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 spinSpeed\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 // boundaries\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 y \cf5 \strokec5 >\cf4 \strokec4  height \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 10\cf4 \strokec4  \cf5 \strokec5 ||\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 x \cf5 \strokec5 >\cf4 \strokec4  width \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 10\cf4 \strokec4  \cf5 \strokec5 ||\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 x \cf5 \strokec5 <\cf4 \strokec4  \cf5 \strokec5 -\cf6 \strokec6 10\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 reset\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3             draw\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 save\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 translate\cf5 \strokec5 (\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 x\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 y\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 rotate\cf5 \strokec5 (\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 angle \cf5 \strokec5 *\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf2 \strokec2 PI\cf4 \strokec4  \cf5 \strokec5 /\cf4 \strokec4  \cf6 \strokec6 180\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 fillStyle \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `rgba(255, 182, 193, \cf5 \strokec5 $\{\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 opacity\cf5 \strokec5 \}\cf7 \strokec7 )`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 beginPath\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // Cherry petal shape curve\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 ellipse\cf5 \strokec5 (\cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 size\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 size \cf5 \strokec5 /\cf4 \strokec4  \cf6 \strokec6 1.6\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf2 \strokec2 PI\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 2\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 fill\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 \cf8 \strokec8 // Add a small shadow/depth\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 fillStyle \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `rgba(255, 105, 180, \cf5 \strokec5 $\{\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 opacity \cf5 \strokec5 +\cf4 \strokec4  \cf6 \strokec6 0.2\cf5 \strokec5 \}\cf7 \strokec7 )`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 beginPath\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 arc\cf5 \strokec5 (-\cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 size\cf5 \strokec5 /\cf6 \strokec6 2\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 this\cf5 \strokec5 .\cf4 \strokec4 size\cf5 \strokec5 /\cf6 \strokec6 4\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf2 \strokec2 PI\cf5 \strokec5 *\cf6 \strokec6 2\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 fill\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 ctx\cf5 \strokec5 .\cf4 \strokec4 restore\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 let\cf4 \strokec4  wind \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 0.1\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         window\cf5 \strokec5 .\cf4 \strokec4 addEventListener\cf5 \strokec5 (\cf7 \strokec7 'mousemove'\cf5 \strokec5 ,\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 e\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf8 \strokec8 // Dynamically affect wind with cursor position\cf4 \cb1 \strokec4 \
+\cb3             wind \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 e\cf5 \strokec5 .\cf4 \strokec4 clientX \cf5 \strokec5 /\cf4 \strokec4  width \cf5 \strokec5 -\cf4 \strokec4  \cf6 \strokec6 0.5\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 1.5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \});\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // Initialize petals\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 for\cf4 \strokec4  \cf5 \strokec5 (\cf9 \strokec9 let\cf4 \strokec4  i \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ;\cf4 \strokec4  i \cf5 \strokec5 <\cf4 \strokec4  petalCount\cf5 \strokec5 ;\cf4 \strokec4  i\cf5 \strokec5 ++)\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             petals\cf5 \strokec5 .\cf4 \strokec4 push\cf5 \strokec5 (\cf9 \strokec9 new\cf4 \strokec4  \cf2 \strokec2 Petal\cf5 \strokec5 ());\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  animateSakura\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             ctx\cf5 \strokec5 .\cf4 \strokec4 clearRect\cf5 \strokec5 (\cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \strokec4  width\cf5 \strokec5 ,\cf4 \strokec4  height\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             petals\cf5 \strokec5 .\cf4 \strokec4 forEach\cf5 \strokec5 (\cf4 \strokec4 p \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 p\cf5 \strokec5 .\cf4 \strokec4 update\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                 p\cf5 \strokec5 .\cf4 \strokec4 draw\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \});\cf4 \cb1 \strokec4 \
+\cb3             requestAnimationFrame\cf5 \strokec5 (\cf4 \strokec4 animateSakura\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         window\cf5 \strokec5 .\cf4 \strokec4 addEventListener\cf5 \strokec5 (\cf7 \strokec7 'resize'\cf5 \strokec5 ,\cf4 \strokec4  \cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             width \cf5 \strokec5 =\cf4 \strokec4  canvas\cf5 \strokec5 .\cf4 \strokec4 width \cf5 \strokec5 =\cf4 \strokec4  window\cf5 \strokec5 .\cf4 \strokec4 innerWidth\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             height \cf5 \strokec5 =\cf4 \strokec4  canvas\cf5 \strokec5 .\cf4 \strokec4 height \cf5 \strokec5 =\cf4 \strokec4  window\cf5 \strokec5 .\cf4 \strokec4 innerHeight\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \});\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // Start animating on load\cf4 \cb1 \strokec4 \
+\cb3         window\cf5 \strokec5 .\cf4 \strokec4 onload \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 function\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             animateSakura\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             renderMembers\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             \cf8 \strokec8 // Load the first member as default\cf4 \cb1 \strokec4 \
+\cb3             selectMember\cf5 \strokec5 (\cf6 \strokec6 0\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \};\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // 2. Mock Database & CDP members\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  mockMembers \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 [\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 name\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u27387 \u26691 \u23567 \u26149 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 avatar\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u55356 \u57144 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 badge\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u36229 \u32026 \u24544 \u35488 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 recency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 8\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 frequency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 9\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 monetary\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 11200\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 cart\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "yes"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 browse\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "high"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 color\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "rose"\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 name\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u32160 \u24847 \u38463 \u33865 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 avatar\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u55356 \u57137 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 badge\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u26032 \u32160 \u20027 \u21147 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 recency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 22\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 frequency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 4\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 monetary\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 5600\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 cart\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "yes"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 browse\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "medium"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 color\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "emerald"\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 name\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u26262 \u38525 \u26228 \u26228 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 avatar\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u9728 \u65039 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 badge\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u28507 \u21147 \u26032 \u26143 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 recency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 42\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 frequency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 3\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 monetary\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 3800\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 cart\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "no"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 browse\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "medium"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 color\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "amber"\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 name\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u26149 \u38647 \u26313 \u26313 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 avatar\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u9889 \u65039 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 badge\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u27969 \u22833 \u38928 \u35686 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 recency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 78\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 frequency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 1\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 monetary\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 1200\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 cart\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "no"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 browse\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "low"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 color\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "indigo"\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 name\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u20908 \u30496 \u38463 \u38634 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 avatar\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u10052 \u65039 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 badge\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u28145 \u24230 \u27785 \u30561 "\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 recency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 110\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 frequency\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 monetary\cf5 \strokec5 :\cf4 \strokec4  \cf6 \strokec6 600\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 cart\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "no"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 browse\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "low"\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                 color\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "sky"\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 ];\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 let\cf4 \strokec4  selectedMemberIndex \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 null\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  renderMembers\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  container \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'member-cards-container'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             container\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 ''\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             mockMembers\cf5 \strokec5 .\cf4 \strokec4 forEach\cf5 \strokec5 ((\cf4 \strokec4 m\cf5 \strokec5 ,\cf4 \strokec4  idx\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 const\cf4 \strokec4  isSelected \cf5 \strokec5 =\cf4 \strokec4  selectedMemberIndex \cf5 \strokec5 ===\cf4 \strokec4  idx\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 const\cf4 \strokec4  activeBorder \cf5 \strokec5 =\cf4 \strokec4  isSelected \cf5 \strokec5 ?\cf4 \strokec4  \cf7 \strokec7 'border-sakura-400 bg-sakura-500/10 scale-105'\cf4 \strokec4  \cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 'border-slate-800/60 bg-slate-900/40 hover:border-slate-700 hover:scale-102'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 \cf9 \strokec9 let\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 ''\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 idx \cf5 \strokec5 ===\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 )\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'bg-rose-500/10 text-rose-300 border-rose-500/20'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 idx \cf5 \strokec5 ===\cf4 \strokec4  \cf6 \strokec6 1\cf5 \strokec5 )\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'bg-emerald-500/10 text-emerald-300 border-emerald-500/20'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 idx \cf5 \strokec5 ===\cf4 \strokec4  \cf6 \strokec6 2\cf5 \strokec5 )\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'bg-amber-500/10 text-amber-300 border-amber-500/20'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 idx \cf5 \strokec5 ===\cf4 \strokec4  \cf6 \strokec6 3\cf5 \strokec5 )\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'bg-indigo-500/10 text-indigo-300 border-indigo-500/20'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 else\cf4 \strokec4  badgeClass \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'bg-sky-500/10 text-sky-300 border-sky-500/20'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3                 container\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 +=\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <div onclick="selectMember(\cf5 \strokec5 $\{\cf4 \strokec4 idx\cf5 \strokec5 \}\cf7 \strokec7 )" class="p-3 border rounded-xl text-center cursor-pointer transition-all \cf5 \strokec5 $\{\cf4 \strokec4 activeBorder\cf5 \strokec5 \}\cf7 \strokec7  relative">\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         <div class="text-2xl mb-1">\cf5 \strokec5 $\{\cf4 \strokec4 m\cf5 \strokec5 .\cf4 \strokec4 avatar\cf5 \strokec5 \}\cf7 \strokec7 </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         <div class="text-xs font-bold text-white mb-1 truncate">\cf5 \strokec5 $\{\cf4 \strokec4 m\cf5 \strokec5 .\cf4 \strokec4 name\cf5 \strokec5 \}\cf7 \strokec7 </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         <span class="text-[9px] px-1.5 py-0.5 rounded-full border \cf5 \strokec5 $\{\cf4 \strokec4 badgeClass\cf5 \strokec5 \}\cf7 \strokec7  font-semibold">\cf5 \strokec5 $\{\cf4 \strokec4 m\cf5 \strokec5 .\cf4 \strokec4 badge\cf5 \strokec5 \}\cf7 \strokec7 </span>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3             \cf5 \strokec5 \});\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  selectMember\cf5 \strokec5 (\cf4 \strokec4 idx\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             selectedMemberIndex \cf5 \strokec5 =\cf4 \strokec4  idx\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  member \cf5 \strokec5 =\cf4 \strokec4  mockMembers\cf5 \strokec5 [\cf4 \strokec4 idx\cf5 \strokec5 ];\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Sync values to tuner\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-recency'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  member\cf5 \strokec5 .\cf4 \strokec4 recency\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-frequency'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  member\cf5 \strokec5 .\cf4 \strokec4 frequency\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-monetary'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  member\cf5 \strokec5 .\cf4 \strokec4 monetary\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-cart'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  member\cf5 \strokec5 .\cf4 \strokec4 cart\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-browse'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  member\cf5 \strokec5 .\cf4 \strokec4 browse\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             renderMembers\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             updatePredictor\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  toggleBlueprintInfo\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  details \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'blueprint-details'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             details\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 toggle\cf5 \strokec5 (\cf7 \strokec7 'hidden'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  resetToDefault\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-recency'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 30\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-frequency'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 3\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-monetary'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 3000\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-cart'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "no"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-browse'\cf5 \strokec5 ).\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "medium"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             selectedMemberIndex \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 null\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             renderMembers\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             updatePredictor\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // 3. AI Predictor Sandbox Logic\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  updatePredictor\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  r \cf5 \strokec5 =\cf4 \strokec4  parseInt\cf5 \strokec5 (\cf4 \strokec4 document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-recency'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  f \cf5 \strokec5 =\cf4 \strokec4  parseInt\cf5 \strokec5 (\cf4 \strokec4 document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-frequency'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  m \cf5 \strokec5 =\cf4 \strokec4  parseInt\cf5 \strokec5 (\cf4 \strokec4 document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-monetary'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  cart \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-cart'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  browse \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'param-browse'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Display values updates\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-recency-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 r\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u22825 \u20839 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-frequency-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 f\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u27425 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-monetary-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `NT\cf4 \strokec4 $\cf7 \strokec7  \cf5 \strokec5 $\{\cf4 \strokec4 m\cf5 \strokec5 .\cf4 \strokec4 toLocaleString\cf5 \strokec5 ()\}\cf7 \strokec7 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-cart-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  cart \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'yes'\cf4 \strokec4  \cf5 \strokec5 ?\cf4 \strokec4  \cf7 \strokec7 '\uc0\u26159 '\cf4 \strokec4  \cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 '\uc0\u28961 '\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  browseChinese \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 '\uc0\u20559 \u20302 '\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 browse \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'high'\cf5 \strokec5 )\cf4 \strokec4  browseChinese \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 '\uc0\u39640 \u38971 \u32321 '\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 browse \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'medium'\cf5 \strokec5 )\cf4 \strokec4  browseChinese \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 '\uc0\u20598 \u29246 \u38364 \u27880 '\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-browse-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  browseChinese\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Calculate Spring Repurchase Probability (0 - 100%)\cf4 \cb1 \strokec4 \
+\cb3             \cf8 \strokec8 // Recency (Lower R is better)\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 r \cf5 \strokec5 <=\cf4 \strokec4  \cf6 \strokec6 7\cf5 \strokec5 )\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 35\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 r \cf5 \strokec5 <=\cf4 \strokec4  \cf6 \strokec6 30\cf5 \strokec5 )\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 25\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 r \cf5 \strokec5 <=\cf4 \strokec4  \cf6 \strokec6 60\cf5 \strokec5 )\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 15\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 r \cf5 \strokec5 <=\cf4 \strokec4  \cf6 \strokec6 90\cf5 \strokec5 )\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  scoreR \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Frequency (Higher F is better)\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  scoreF \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 min\cf5 \strokec5 (\cf4 \strokec4 f \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 4\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 30\cf5 \strokec5 );\cf4 \strokec4  \cf8 \strokec8 // max 30 points\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Monetary (Higher M is better)\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  scoreM \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 min\cf5 \strokec5 ((\cf4 \strokec4 m \cf5 \strokec5 /\cf4 \strokec4  \cf6 \strokec6 15000\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 20\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 20\cf5 \strokec5 );\cf4 \strokec4  \cf8 \strokec8 // max 20 points\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Behaviors\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  scoreBehaviors \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 0\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 cart \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'yes'\cf5 \strokec5 )\cf4 \strokec4  scoreBehaviors \cf5 \strokec5 +=\cf4 \strokec4  \cf6 \strokec6 10\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 browse \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'high'\cf5 \strokec5 )\cf4 \strokec4  scoreBehaviors \cf5 \strokec5 +=\cf4 \strokec4  \cf6 \strokec6 5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 browse \cf5 \strokec5 ===\cf4 \strokec4  \cf7 \strokec7 'medium'\cf5 \strokec5 )\cf4 \strokec4  scoreBehaviors \cf5 \strokec5 +=\cf4 \strokec4  \cf6 \strokec6 2\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Final probability summation\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  finalProbability \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 round\cf5 \strokec5 (\cf4 \strokec4 scoreR \cf5 \strokec5 +\cf4 \strokec4  scoreF \cf5 \strokec5 +\cf4 \strokec4  scoreM \cf5 \strokec5 +\cf4 \strokec4  scoreBehaviors\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             finalProbability \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 max\cf5 \strokec5 (\cf6 \strokec6 2\cf5 \strokec5 ,\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 min\cf5 \strokec5 (\cf4 \strokec4 finalProbability\cf5 \strokec5 ,\cf4 \strokec4  \cf6 \strokec6 100\cf5 \strokec5 ));\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Render score\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-score-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 finalProbability\cf5 \strokec5 \}\cf7 \strokec7 %`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Draw Flower growth & Blooming states based on finalProbability\cf4 \cb1 \strokec4 \
+\cb3             renderFlowerState\cf5 \strokec5 (\cf4 \strokec4 finalProbability\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  renderFlowerState\cf5 \strokec5 (\cf4 \strokec4 prob\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  bloomG \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'flower-bloom'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  stem \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'flower-stem'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  leafLeft \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'flower-leaf-left'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  leafRight \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'flower-leaf-right'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  banner \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'tier-banner'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  tierNameText \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'tier-name-text'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  tierDescText \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'tier-desc-text'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  lineMsgText \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'line-msg-text'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Reset stem dash offset based on score (simulating growth)\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  strokeDash \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 100\cf4 \strokec4  \cf5 \strokec5 -\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 prob \cf5 \strokec5 *\cf4 \strokec4  \cf6 \strokec6 0.8\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             stem\cf5 \strokec5 .\cf4 \strokec4 style\cf5 \strokec5 .\cf4 \strokec4 strokeDashoffset \cf5 \strokec5 =\cf4 \strokec4  strokeDash\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Leaves growth\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  leafScale \cf5 \strokec5 =\cf4 \strokec4  \cf2 \strokec2 Math\cf5 \strokec5 .\cf4 \strokec4 max\cf5 \strokec5 (\cf6 \strokec6 0.2\cf5 \strokec5 ,\cf4 \strokec4  prob \cf5 \strokec5 /\cf4 \strokec4  \cf6 \strokec6 100\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             leafLeft\cf5 \strokec5 .\cf4 \strokec4 setAttribute\cf5 \strokec5 (\cf7 \strokec7 'transform'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 `scale(\cf5 \strokec5 $\{\cf4 \strokec4 leafScale\cf5 \strokec5 \}\cf7 \strokec7 ) translate(\cf5 \strokec5 $\{(\cf6 \strokec6 1\cf5 \strokec5 -\cf4 \strokec4 leafScale\cf5 \strokec5 )*\cf6 \strokec6 100\cf5 \strokec5 \}\cf7 \strokec7 , 0)`\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             leafRight\cf5 \strokec5 .\cf4 \strokec4 setAttribute\cf5 \strokec5 (\cf7 \strokec7 'transform'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 `scale(\cf5 \strokec5 $\{\cf4 \strokec4 leafScale\cf5 \strokec5 \}\cf7 \strokec7 ) translate(\cf5 \strokec5 $\{(\cf6 \strokec6 1\cf5 \strokec5 -\cf4 \strokec4 leafScale\cf5 \strokec5 )*\cf6 \strokec6 100\cf5 \strokec5 \}\cf7 \strokec7 , 0)`\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Clear petals inside bloom group\cf4 \cb1 \strokec4 \
+\cb3             bloomG\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 ''\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  colorHex \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 '#e11d59'\cf5 \strokec5 ;\cf4 \strokec4  \cf8 \strokec8 // sakura\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  currentMemberName \cf5 \strokec5 =\cf4 \strokec4  selectedMemberIndex \cf5 \strokec5 !==\cf4 \strokec4  \cf9 \strokec9 null\cf4 \strokec4  \cf5 \strokec5 ?\cf4 \strokec4  mockMembers\cf5 \strokec5 [\cf4 \strokec4 selectedMemberIndex\cf5 \strokec5 ].\cf4 \strokec4 name \cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u27492 \u23458 \u25142 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 prob \cf5 \strokec5 >=\cf4 \strokec4  \cf6 \strokec6 75\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // HIGH REPURCHASE TIER: "\uc0\u27387 \u33457 \u32026  VIP (Sakura Tier)"\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u55356 \u57144  \u27387 \u33457 \u32026  VIP (\u39640 \u22238 \u36092 \u28507 \u21147 )`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "text-md font-black text-rose-300 text-glow-sakura"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierDescText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u26368 \u36817 \u26377 \u28040 \u36027 \u19988 \u38971 \u29575 \u39640 \u65292 \u21152 \u19978 \u24375 \u28872 \u30340 \u32218 \u19978 \u36092 \u29289 \u36554 \u24847 \u22294 \u65281 \u24314 \u35696 \u30332 \u36865 \u12304 NT\cf4 \strokec4 $\cf7 \strokec7 200 \uc0\u28961 \u38272 \u27323 \u26149 \u27387 \u25240 \u25187 \u21048 \u12305 \u65292 \u37782 \u23450 \u24544 \u35488 \u24230 \u12289 \u24118 \u21205 \u39640 \u21934 \u20729 \u26032 \u21697 \u37559 \u21806 \u12290 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 banner\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "w-full text-center p-4 rounded-2xl border border-rose-500/30 bg-rose-500/10 mb-4"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cb1 \
+\cb3                 \cf8 \strokec8 // Gorgeous fully opened flower SVG with dynamic sakura petals\cf4 \cb1 \strokec4 \
+\cb3                 bloomG\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <!-- Fully opened petals -->\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <circle cx="0" cy="0" r="14" fill="#facc15" /> <!-- yellow center -->\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C-15,-25 15,-25 0,0" fill="#f43f72" opacity="0.9" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C15,-25 35,-5 0,0" fill="#f43f72" opacity="0.9" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C25,15 15,35 0,0" fill="#f43f72" opacity="0.9" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C-15,35 -35,15 0,0" fill="#f43f72" opacity="0.9" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C-35,-5 -15,-25 0,0" fill="#f43f72" opacity="0.9" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <!-- Inner glow -->\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <circle cx="0" cy="0" r="7" fill="#fff5f6" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3                 \cf8 \strokec8 // Set default mobile message hint\cf4 \cb1 \strokec4 \
+\cb3                 lineMsgText\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u12304 \u27387 \u33457 \u26149 \u23395 \u29305 \u20856 \u12305 \u35242 \u24859 \u30340 \u26371 \u21729 \u65292 \u55356 \u57144  \u38525 \u20809 \u26126 \u23194 \u65292 \u26149 \u38647 \u21021 \u38911 \u65281 \u24863 \u24565 \u24744 \u19968 \u30452 \u20197 \u20358 \u30340 \u25903 \u25345 \u65292 \u25105 \u20497 \u28858 \u24744 \u28310 \u20633 \u20102  **\u26149 \u27387 \u28961 \u38272 \u27323 \u25240 \u25187 \u21048  NT\cf4 \strokec4 $\cf7 \strokec7 200**\uc0\u12290 \u40670 \u25802 \u19979 \u26041 \u36899 \u32080 \u31435 \u21363 \u33287 \u26032 \u21697 \u19968 \u21516 \u32187 \u25918 \u21543 \u65281 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 prob \cf5 \strokec5 >=\cf4 \strokec4  \cf6 \strokec6 40\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // MEDIUM REPURCHASE TIER: "\uc0\u26032 \u32160 \u27963 \u36493 \u23458  (Green Tier)"\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u55356 \u57137  \u26032 \u32160 \u27963 \u36493 \u23458  (\u20013 \u22238 \u36092 \u28507 \u21147 )`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "text-md font-bold text-emerald-300 text-glow-green"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierDescText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u22238 \u36092 \u24847 \u39000 \u31337 \u23450 \u20294 \u38656 \u35201 \u20652 \u21270 \u65281 \u24314 \u35696 \u30332 \u34892 \u12304 \u28415  NT\cf4 \strokec4 $\cf7 \strokec7 1000 \uc0\u25240  NT\cf4 \strokec4 $\cf7 \strokec7 200 \uc0\u38272 \u27323 \u21048 \u12305 \u65292 \u36969 \u26178 \u21050 \u28608 \u36092 \u29289 \u31811 \u22823 \u23567 \u20006 \u25552 \u39640 \u22238 \u36092 \u29575 \u12290 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 banner\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "w-full text-center p-4 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 mb-4"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 // Half opened Bud/Flower SVG\cf4 \cb1 \strokec4 \
+\cb3                 bloomG\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <!-- Half opened bud -->\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 C-10,-18 10,-18 0,0" fill="#34d399" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M-5,0 C-20,-15 5,-15 -5,0" fill="#f43f72" opacity="0.8"/>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M5,0 C-5,-15 20,-15 5,0" fill="#f43f72" opacity="0.8"/>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <circle cx="0" cy="-3" r="5" fill="#facc15" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3                 lineMsgText\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u12304 \u26032 \u32160 \u32321 \u33538 \u20419 \u37559 \u12305 \u21704 \u22217 \u65281 \u55356 \u57151  \u26262 \u21644 \u26149 \u22825 \u26368 \u36969 \u21512 \u36984 \u36092 \u26032 \u21697 \u20102 \u12290 \u28858 \u24744 \u22857 \u19978  **\u28415 \u38989 \u25240  NT\cf4 \strokec4 $\cf7 \strokec7 200 \uc0\u20778 \u24800 \u21048 **\u12290 \u36817 \u26399 \u28687 \u35261 \u30340 \u26032 \u27454 \u26149 \u35037 \u33287 \u31934 \u32251 \u23621 \u23478 \u22909 \u29289 \u27491 \u31561 \u33879 \u24744 \u21602 \u65281 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // LOW REPURCHASE TIER: "\uc0\u20908 \u30496 \u27785 \u30561 \u23458  (Winter Tier)"\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u10052 \u65039  \u20908 \u30496 \u27785 \u30561 \u23458  (\u20302 \u22238 \u36092 \u27969 \u22833 \u23458 )`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierNameText\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "text-md font-bold text-slate-400"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 tierDescText\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u38263 \u26399 \u26410 \u28040 \u36027 \u65292 APP \u20063 \u25509 \u36817 \u19981 \u27963 \u21205 \u12290 AI \u38928 \u28204 \u19979 \u26376 \u27969 \u22833 \u29575 \u39640 \u65292 \u38656 \u35201 \u30332 \u36865 \u12304 NT\cf4 \strokec4 $\cf7 \strokec7 300 \uc0\u36229 \u20540 \u21914 \u37266 \u25240 \u25187 \u21048 \u65288 \u38480 \u26178 7\u22825 \u65289 \u12305 \u36914 \u34892 \u24375 \u25928 \u21914 \u37266 \u33287 \u28331 \u24773 \u21839 \u20505 \u12290 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 banner\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "w-full text-center p-4 rounded-2xl border border-slate-700 bg-slate-900/60 mb-4"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3                 \cf8 \strokec8 // Closed sprout/seed SVG\cf4 \cb1 \strokec4 \
+\cb3                 bloomG\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <!-- Seed/Tiny Bud sprout -->\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <circle cx="0" cy="0" r="4" fill="#a855f7" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <path d="M0,0 Q-8,-10 -2,-12 Q2,-12 0,0" fill="#34d399" />\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3                 lineMsgText\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u12304 \u22909 \u20037 \u19981 \u35211 \u28331 \u24773 \u22238 \u27512 \u12305 \u22909 \u20037 \u27794 \u22312 \u21697 \u29260 \u39208 \u30475 \u21040 \u20320 \u20102 \u65292 \u25105 \u20497 \u30495 \u30340 \u24456 \u24819 \u24565 \u20320 \u65281 \u10052 \u65039  \u22312 \u36889 \u20491 \u30334 \u33457 \u30427 \u38283 \u30340 \u26149 \u20998 \u26178 \u31680 \u65292 \u25105 \u20497 \u29305 \u21029 \u36865 \u24744  **NT\cf4 \strokec4 $\cf7 \strokec7 300 \uc0\u26262 \u20908 \u21914 \u37266 \u21048 **\u65292 \u31069 \u24744 \u30340 \u26149 \u22825 \u22810 \u37319 \u22810 \u23039 \u12290 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // 4. Send Coupon/Simulation Interaction\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  simulateLinePush\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  probText \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'val-score-text'\cf5 \strokec5 ).\cf4 \strokec4 innerText\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  prob \cf5 \strokec5 =\cf4 \strokec4  parseInt\cf5 \strokec5 (\cf4 \strokec4 probText\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  couponCard \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'line-coupon-card'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Dynamic content mapping\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  titleElem \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'coupon-title'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  subtitleElem \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'coupon-subtitle'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  valElem \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'coupon-value'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  recElem \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'coupon-recommend-item'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  currentMemberName \cf5 \strokec5 =\cf4 \strokec4  selectedMemberIndex \cf5 \strokec5 !==\cf4 \strokec4  \cf9 \strokec9 null\cf4 \strokec4  \cf5 \strokec5 ?\cf4 \strokec4  mockMembers\cf5 \strokec5 [\cf4 \strokec4 selectedMemberIndex\cf5 \strokec5 ].\cf4 \strokec4 name \cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 "\uc0\u36020 \u36051 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 prob \cf5 \strokec5 >=\cf4 \strokec4  \cf6 \strokec6 75\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 titleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u55356 \u57144  \u26149 \u27387 \u28961 \u38272 \u27323 \u38480 \u23450 \u21048 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 subtitleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u23562 \u27054 \u26371 \u21729  \cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u23560 \u20139 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 valElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u28961 \u38272 \u27323  NT$ 200 \u30452 \u25509 \u25240 \u25269 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 recElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u26149 \u23395 \u38480 \u23450 \u30343 \u23478 \u39321 \u27675 \u31150 \u30418  & \u39640 \u27611 \u21033 \u33298 \u27963 \u32068 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 prob \cf5 \strokec5 >=\cf4 \strokec4  \cf6 \strokec6 40\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 titleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u55356 \u57137  \u26032 \u32160 \u32321 \u33538 \u28415 \u38989 \u25240 \u25269 \u21048 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 subtitleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u27963 \u21147 \u26371 \u21729  \cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u25512 \u34214 \u23560 \u20139 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 valElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u28040 \u36027 \u28415  NT$ 1,000 \u25240  NT$ 200"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 recElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u29105 \u37559 \u26149 \u35037 \u20445 \u28629 \u32068  & \u27387 \u33457 \u20114 \u35036 \u31934 \u33775 \u28082 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 titleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u10052 \u65039  \u26149 \u22238 \u22823 \u22320  \u26262 \u24515 \u21914 \u37266 \u21048 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 subtitleElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\uc0\u22909 \u20037 \u19981 \u35211 \u65281 \u29305 \u21029 \u28310 \u20633 \u30340 \u22238 \u27512 \u22823 \u31150 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 valElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u38480 \u26178  7 \u22825  NT$ 300 \u36229 \u32026 \u25269 \u29992 \u21048 "\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 recElem\cf5 \strokec5 .\cf4 \strokec4 innerText \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 "\uc0\u21697 \u29260 \u20154 \u27683 \u29190 \u27454 \u26149 \u23395 \u35703 \u33178 \u32068  (\u29105 \u37559 \u30772 \u33836 )"\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Animate card display\cf4 \cb1 \strokec4 \
+\cb3             couponCard\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 remove\cf5 \strokec5 (\cf7 \strokec7 'hidden'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             couponCard\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 add\cf5 \strokec5 (\cf7 \strokec7 'animate-bounce'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             setTimeout\cf5 \strokec5 (()\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 couponCard\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 remove\cf5 \strokec5 (\cf7 \strokec7 'animate-bounce'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \strokec4  \cf6 \strokec6 1000\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Toast feedback\cf4 \cb1 \strokec4 \
+\cb3             showToast\cf5 \strokec5 (\cf7 \strokec7 `\uc0\u26149 \u27387 \u25512 \u25773 \u30332 \u36865 \u25104 \u21151 \u65281 \u24050 \u23559 \u20491 \u20154 \u21270 \u20419 \u37559 \u36865 \u36948  \cf5 \strokec5 $\{\cf4 \strokec4 currentMemberName\cf5 \strokec5 \}\cf7 \strokec7  \uc0\u30340  LINE OA \u24115 \u25142 \u65281 `\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  showToast\cf5 \strokec5 (\cf4 \strokec4 msg\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  toast \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 createElement\cf5 \strokec5 (\cf7 \strokec7 'div'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             toast\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'fixed bottom-5 right-5 z-50 bg-gradient-to-r from-sakura-400 to-sakura-500 text-white font-bold text-xs py-3 px-5 rounded-xl shadow-2xl flex items-center gap-2 border border-sakura-200/20 transition-all duration-500 transform translate-y-20 opacity-0'\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             toast\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `<i class="fa-solid fa-circle-check text-base"></i> <span>\cf5 \strokec5 $\{\cf4 \strokec4 msg\cf5 \strokec5 \}\cf7 \strokec7 </span>`\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             document\cf5 \strokec5 .\cf4 \strokec4 body\cf5 \strokec5 .\cf4 \strokec4 appendChild\cf5 \strokec5 (\cf4 \strokec4 toast\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Animate in\cf4 \cb1 \strokec4 \
+\cb3             setTimeout\cf5 \strokec5 (()\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 toast\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 remove\cf5 \strokec5 (\cf7 \strokec7 'translate-y-20'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 'opacity-0'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \strokec4  \cf6 \strokec6 100\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Animate out\cf4 \cb1 \strokec4 \
+\cb3             setTimeout\cf5 \strokec5 (()\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 toast\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 add\cf5 \strokec5 (\cf7 \strokec7 'translate-y-20'\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 'opacity-0'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 setTimeout\cf5 \strokec5 (()\cf4 \strokec4  \cf5 \strokec5 =>\cf4 \strokec4  toast\cf5 \strokec5 .\cf4 \strokec4 remove\cf5 \strokec5 (),\cf4 \strokec4  \cf6 \strokec6 500\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \},\cf4 \strokec4  \cf6 \strokec6 3000\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // 5. TONY \uc0\u32769 \u24107  AI Consultant chat - integrating custom Gemini 2.5 API with exponential backoff\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  chatLogs \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'ai-chat-logs'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  chatLoader \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'chat-loader'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 const\cf4 \strokec4  chatInput \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'user-chat-input'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  appendMessage\cf5 \strokec5 (\cf4 \strokec4 sender\cf5 \strokec5 ,\cf4 \strokec4  text\cf5 \strokec5 ,\cf4 \strokec4  isUser \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 false\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  msgDiv \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 createElement\cf5 \strokec5 (\cf7 \strokec7 'div'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             msgDiv\cf5 \strokec5 .\cf4 \strokec4 className \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 'flex items-start gap-2.5 '\cf4 \strokec4  \cf5 \strokec5 +\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 isUser \cf5 \strokec5 ?\cf4 \strokec4  \cf7 \strokec7 'justify-end'\cf4 \strokec4  \cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 ''\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 isUser\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 msgDiv\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <div class="bg-sakura-500/10 border border-sakura-400/30 p-3 rounded-xl text-slate-100 max-w-[85%]">\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         <p class="font-bold text-slate-300 mb-1">\uc0\u24744  \u55357 \u56492 </p>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         \cf5 \strokec5 $\{\cf4 \strokec4 text\cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 msgDiv\cf5 \strokec5 .\cf4 \strokec4 innerHTML \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                     <div class="w-7 h-7 bg-sakura-400/15 rounded-full border border-sakura-300/30 flex items-center justify-center shrink-0">\uc0\u55356 \u57144 </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     <div class="bg-slate-900 border border-slate-800 p-3 rounded-xl text-slate-200 max-w-[85%]">\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         <p class="font-bold text-sakura-300 mb-1">TONY \uc0\u32769 \u24107  \u55356 \u57144 </p>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                         \cf5 \strokec5 $\{\cf4 \strokec4 text\cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                     </div>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             chatLogs\cf5 \strokec5 .\cf4 \strokec4 appendChild\cf5 \strokec5 (\cf4 \strokec4 msgDiv\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             chatLogs\cf5 \strokec5 .\cf4 \strokec4 scrollTop \cf5 \strokec5 =\cf4 \strokec4  chatLogs\cf5 \strokec5 .\cf4 \strokec4 scrollHeight\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 function\cf4 \strokec4  askPresetQuestion\cf5 \strokec5 (\cf4 \strokec4 q\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             chatInput\cf5 \strokec5 .\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  q\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             sendUserQuery\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf9 \strokec9 async\cf4 \strokec4  \cf9 \strokec9 function\cf4 \strokec4  sendUserQuery\cf5 \strokec5 ()\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  query \cf5 \strokec5 =\cf4 \strokec4  chatInput\cf5 \strokec5 .\cf4 \strokec4 value\cf5 \strokec5 .\cf4 \strokec4 trim\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (!\cf4 \strokec4 query\cf5 \strokec5 )\cf4 \strokec4  \cf9 \strokec9 return\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             appendMessage\cf5 \strokec5 (\cf7 \strokec7 "User"\cf5 \strokec5 ,\cf4 \strokec4  query\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 true\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             chatInput\cf5 \strokec5 .\cf4 \strokec4 value \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 ''\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Show loader\cf4 \cb1 \strokec4 \
+\cb3             chatLoader\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 remove\cf5 \strokec5 (\cf7 \strokec7 'hidden'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  customKey \cf5 \strokec5 =\cf4 \strokec4  document\cf5 \strokec5 .\cf4 \strokec4 getElementById\cf5 \strokec5 (\cf7 \strokec7 'gemini-key'\cf5 \strokec5 ).\cf4 \strokec4 value\cf5 \strokec5 .\cf4 \strokec4 trim\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // System instructions reflecting Tony's personality from doc\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  systemPrompt \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7 You are TONY \uc0\u32769 \u24107  (Tony Teacher), a highly energetic, optimistic, and deeply professional "\u29983 \u27963 \u29986 \u26989  AI \u25033 \u29992 \u35215 \u21123 \u24107 " (Lifestyle Industry AI Application Planner). \cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 Your style is encouraging, structured, using bullet points, and welcoming, filled with spring-themed cheerfulness (\uc0\u55356 \u57144 , \u55356 \u57151 , \u55356 \u57137 , \u9728 \u65039 , \u10052 \u65039 ).\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 You are discussing the user's specific uploaded blueprint: "\uc0\u38928 \u28204 \u21738 \u20123 \u26371 \u21729 \u19979 \u20491 \u26376 \u26368 \u26377 \u21487 \u33021 \u22238 \u36092 \u65292 \u31934 \u28310 \u30332 \u36865 \u20778 \u24800 \u21048 ".\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 Refer directly to:\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 1. Time Window of analysis.\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 2. Feature engineering of APP behavior (views, clicks, cart addition).\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 3. RFM Model logic for grading members (VIP/Cherry Level, Active/Green Level, Sleeping/Winter Level).\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 4. Customer Data Platform (CDP) concept as a central base.\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 5. Integration with LINE OA (for push notifications) & POS Systems (for feedback loop and redemption logging).\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 6. Indirect integration with Staff Roster/Scheduling (indirect operational support based on prediction spikes).\cf4 \cb1 \strokec4 \
+\
+\cf7 \cb3 \strokec7 Keep responses structured, in Traditional Chinese (zh-TW), professional, actionable, and filled with your spring consulting charm.\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3             \cf9 \strokec9 try\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // Call Gemini API\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 const\cf4 \strokec4  resultText \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 await\cf4 \strokec4  callGeminiAPI\cf5 \strokec5 (\cf4 \strokec4 query\cf5 \strokec5 ,\cf4 \strokec4  systemPrompt\cf5 \strokec5 ,\cf4 \strokec4  customKey\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 \cf8 \strokec8 // Hide loader & append answer\cf4 \cb1 \strokec4 \
+\cb3                 chatLoader\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 add\cf5 \strokec5 (\cf7 \strokec7 'hidden'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 appendMessage\cf5 \strokec5 (\cf7 \strokec7 "TONY \uc0\u32769 \u24107 "\cf5 \strokec5 ,\cf4 \strokec4  resultText\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 false\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 catch\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 err\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 chatLoader\cf5 \strokec5 .\cf4 \strokec4 classList\cf5 \strokec5 .\cf4 \strokec4 add\cf5 \strokec5 (\cf7 \strokec7 'hidden'\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                 appendMessage\cf5 \strokec5 (\cf7 \strokec7 "TONY \uc0\u32769 \u24107 "\cf5 \strokec5 ,\cf4 \strokec4  \cf7 \strokec7 `\uc0\u55356 \u57144  \u21710 \u21568 \u65281 \u26149 \u26085 \u26262 \u39080 \u19981 \u23567 \u24515 \u21561 \u26039 \u20102 \u32178 \u36335 \u32218 \u65292 \u25110 \u32773  API \u37329 \u38000 \u36899 \u32218 \u26377 \u40670 \u23475 \u32670 \u12290 \u19981 \u36942 \u21029 \u25812 \u24515 \u65281 \u36523 \u28858 \u24744 \u30340 \u35215 \u21123 \u24107 \u65292 TONY \u32769 \u24107 \u20877 \u27425 \u36319 \u24744 \u35079 \u32722 \u65306 \cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \cb3 \strokec7                 <br><br>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 1. <strong>\uc0\u23526 \u39636  POS \u25972 \u21512 \u38364 \u37749 </strong>\u65306 \u22312 \u32080 \u24115 \u26178 \u24341 \u23566 \u23458 \u25142 \u25475 \u25551  LINE \u26781 \u30908 \u12290 \u30070  POS \u26680 \u37559 \u20778 \u24800 \u21048 \u26178 \u65292 \u38656 \u31435 \u21051 \u22238 \u20659 \u12300 \u26371 \u21729 ID+\u20778 \u24800 \u21048 \u20195 \u30908 +\u26680 \u37559 \u21697 \u38917 \u12301 \u32102 \u25976 \u25818 \u20013 \u21488  (CDP)\u65292 \u25165 \u33021 \u24418 \u25104 \u25976 \u25818 \u22823 \u38281 \u29872 \u12290 \cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 <br>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 2. <strong>\uc0\u27785 \u30561 \u23458 \u21914 \u37266 \u31192 \u31496 </strong>\u65306 \u19981 \u35201 \u21482 \u32102 \u25240 \u25187 \u65292 \u37197 \u21512 \u26149 \u23395 \u31680 \u27683 \u25110 \u36899 \u20551 \u65292 \u30332 \u36865 \u20855 \u26377 \u28331 \u24230 \u24863 \u30340 \u31777 \u35338 \u65292 \u20363 \u22914 \u12302 \u26149 \u22825 \u30334 \u33457 \u40778 \u25918 \u65292 \u38463 \u38634 \u24744 \u26368 \u36817 \u36942 \u24471 \u22909 \u21966 \u65311 \u28858 \u24744 \u22857 \u19978 \u26149 \u20998 \u38480 \u23450 \u23560 \u23660 \u21654 \u21857 \u36023 \u19968 \u36865 \u19968 \u21048 \u65292 \u20986 \u38272 \u36208 \u36208 \u21543 \u65281 \u12303 \cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 <br><br>\cf4 \cb1 \strokec4 \
+\cf7 \cb3 \strokec7                 \uc0\u24744 \u21487 \u20197 \u20351 \u29992 \u33258 \u24049 \u30340  Gemini API \u37329 \u38000 \u26044 \u21491 \u19978 \u26041 \u36664 \u20837 \u20197 \u35299 \u37782 \u21363 \u26178  TONY \u32769 \u24107 \u30340 \u26234 \u24935 \u22238 \u31572 \u21908 \u65281 `\cf5 \strokec5 ,\cf4 \strokec4  \cf9 \strokec9 false\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3         \cf8 \strokec8 // 6. Real Gemini API implementation with exponential backoff (Max 5 retries)\cf4 \cb1 \strokec4 \
+\cb3         \cf9 \strokec9 async\cf4 \strokec4  \cf9 \strokec9 function\cf4 \strokec4  callGeminiAPI\cf5 \strokec5 (\cf4 \strokec4 promptText\cf5 \strokec5 ,\cf4 \strokec4  systemInstruction\cf5 \strokec5 ,\cf4 \strokec4  customKey\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  apiKey \cf5 \strokec5 =\cf4 \strokec4  customKey \cf5 \strokec5 ||\cf4 \strokec4  \cf7 \strokec7 ""\cf5 \strokec5 ;\cf4 \strokec4  \cf8 \strokec8 // Empty default keys\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  endpoint \cf5 \strokec5 =\cf4 \strokec4  \cf7 \strokec7 `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=\cf5 \strokec5 $\{\cf4 \strokec4 apiKey\cf5 \strokec5 \}\cf7 \strokec7 `\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  payload \cf5 \strokec5 =\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 contents\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 [\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \{\cf4 \strokec4  parts\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 [\{\cf4 \strokec4  text\cf5 \strokec5 :\cf4 \strokec4  promptText \cf5 \strokec5 \}]\cf4 \strokec4  \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 ],\cf4 \cb1 \strokec4 \
+\cb3                 systemInstruction\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                     parts\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 [\{\cf4 \strokec4  text\cf5 \strokec5 :\cf4 \strokec4  systemInstruction \cf5 \strokec5 \}]\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \};\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf8 \strokec8 // Implementation of Exponential Backoff\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 let\cf4 \strokec4  delay \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 1000\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3             \cf9 \strokec9 const\cf4 \strokec4  maxRetries \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 5\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\
+\cb3             \cf9 \strokec9 for\cf4 \strokec4  \cf5 \strokec5 (\cf9 \strokec9 let\cf4 \strokec4  attempt \cf5 \strokec5 =\cf4 \strokec4  \cf6 \strokec6 1\cf5 \strokec5 ;\cf4 \strokec4  attempt \cf5 \strokec5 <=\cf4 \strokec4  maxRetries\cf5 \strokec5 ;\cf4 \strokec4  attempt\cf5 \strokec5 ++)\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                 \cf9 \strokec9 try\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 const\cf4 \strokec4  response \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 await\cf4 \strokec4  fetch\cf5 \strokec5 (\cf4 \strokec4 endpoint\cf5 \strokec5 ,\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         method\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 'POST'\cf5 \strokec5 ,\cf4 \cb1 \strokec4 \
+\cb3                         headers\cf5 \strokec5 :\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                             \cf7 \strokec7 'Content-Type'\cf5 \strokec5 :\cf4 \strokec4  \cf7 \strokec7 'application/json'\cf4 \cb1 \strokec4 \
+\cb3                         \cf5 \strokec5 \},\cf4 \cb1 \strokec4 \
+\cb3                         body\cf5 \strokec5 :\cf4 \strokec4  \cf2 \strokec2 JSON\cf5 \strokec5 .\cf4 \strokec4 stringify\cf5 \strokec5 (\cf4 \strokec4 payload\cf5 \strokec5 )\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \});\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (!\cf4 \strokec4 response\cf5 \strokec5 .\cf4 \strokec4 ok\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         \cf9 \strokec9 throw\cf4 \strokec4  \cf9 \strokec9 new\cf4 \strokec4  \cf2 \strokec2 Error\cf5 \strokec5 (\cf7 \strokec7 `HTTP Error Status: \cf5 \strokec5 $\{\cf4 \strokec4 response\cf5 \strokec5 .\cf4 \strokec4 status\cf5 \strokec5 \}\cf7 \strokec7 `\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\
+\cb3                     \cf9 \strokec9 const\cf4 \strokec4  data \cf5 \strokec5 =\cf4 \strokec4  \cf9 \strokec9 await\cf4 \strokec4  response\cf5 \strokec5 .\cf4 \strokec4 json\cf5 \strokec5 ();\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 const\cf4 \strokec4  aiText \cf5 \strokec5 =\cf4 \strokec4  data\cf5 \strokec5 .\cf4 \strokec4 candidates\cf5 \strokec5 ?.[\cf6 \strokec6 0\cf5 \strokec5 ]?.\cf4 \strokec4 content\cf5 \strokec5 ?.\cf4 \strokec4 parts\cf5 \strokec5 ?.[\cf6 \strokec6 0\cf5 \strokec5 ]?.\cf4 \strokec4 text\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 aiText\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         \cf9 \strokec9 return\cf4 \strokec4  aiText\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 else\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         \cf9 \strokec9 throw\cf4 \strokec4  \cf9 \strokec9 new\cf4 \strokec4  \cf2 \strokec2 Error\cf5 \strokec5 (\cf7 \strokec7 "Empty response or wrong structure"\cf5 \strokec5 );\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 \}\cf4 \strokec4  \cf9 \strokec9 catch\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 error\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 if\cf4 \strokec4  \cf5 \strokec5 (\cf4 \strokec4 attempt \cf5 \strokec5 ===\cf4 \strokec4  maxRetries\cf5 \strokec5 )\cf4 \strokec4  \cf5 \strokec5 \{\cf4 \cb1 \strokec4 \
+\cb3                         \cf9 \strokec9 throw\cf4 \strokec4  error\cf5 \strokec5 ;\cf4 \strokec4  \cf8 \strokec8 // Propagate error after maximum retries\cf4 \cb1 \strokec4 \
+\cb3                     \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3                     \cf8 \strokec8 // Exponential delay\cf4 \cb1 \strokec4 \
+\cb3                     \cf9 \strokec9 await\cf4 \strokec4  \cf9 \strokec9 new\cf4 \strokec4  \cf2 \strokec2 Promise\cf5 \strokec5 (\cf4 \strokec4 resolve \cf5 \strokec5 =>\cf4 \strokec4  setTimeout\cf5 \strokec5 (\cf4 \strokec4 resolve\cf5 \strokec5 ,\cf4 \strokec4  delay\cf5 \strokec5 ));\cf4 \cb1 \strokec4 \
+\cb3                     delay \cf5 \strokec5 *=\cf4 \strokec4  \cf6 \strokec6 2\cf5 \strokec5 ;\cf4 \cb1 \strokec4 \
+\cb3                 \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3             \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3         \cf5 \strokec5 \}\cf4 \cb1 \strokec4 \
+\cb3     \cf5 \strokec5 </\cf2 \strokec2 script\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3 \strokec5 </\cf2 \strokec2 body\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+\cf5 \cb3 \strokec5 </\cf2 \strokec2 html\cf5 \strokec5 >\cf4 \cb1 \strokec4 \
+}
